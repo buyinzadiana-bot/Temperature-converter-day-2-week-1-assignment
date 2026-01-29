@@ -1,4 +1,4 @@
-public class StudentGradeAnalyze {
+public class StudentGradeAnalyzer {
 
     public static void main(String[] args) {
 
@@ -22,5 +22,19 @@ public class StudentGradeAnalyze {
         return (a + b + c) / 3;
     }
 
+    static String determineGrade(double average) {
+
+        if (average >= 90) {
+            return "A";
+        } else if (average >= 80) {
+            return "B";
+        } else if (average >= 70) {
+            return "C";
+        } else if (average >= 60) {
+            return "D";
+        } else {
+            return "F";
+
+        }
     }
 }
