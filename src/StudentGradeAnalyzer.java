@@ -12,7 +12,15 @@ public class StudentGradeAnalyze {
                 finalExamScore
         );
 
+        String grade = determineGrade(average);
 
+        System.out.println("Average Score: " + average);
+        System.out.println("Final Grade: " + grade);
+    }
+
+    static double calculateAverage(double a, double b, double c) {
+        return (a + b + c) / 3;
+    }
 
     }
 }
